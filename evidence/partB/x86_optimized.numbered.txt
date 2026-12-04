@@ -1,0 +1,26 @@
+     1		.text
+     2		.intel_syntax noprefix
+     3		.file	"factorial.raw.ll"
+     4		.globl	main                            # -- Begin function main
+     5		.p2align	4, 0x90
+     6		.type	main,@function
+     7	main:                                   # @main
+     8	# %bb.0:                                # %entry
+     9		push	rax
+    10		lea	rdi, [rip + .L.fmt.int]
+    11		mov	esi, 720
+    12		mov	al, 0
+    13		call	printf@PLT
+    14		xor	eax, eax
+    15		pop	rcx
+    16		ret
+    17	.Lfunc_end0:
+    18		.size	main, .Lfunc_end0-main
+    19	                                        # -- End function
+    20		.type	.L.fmt.int,@object              # @.fmt.int
+    21		.section	.rodata.str1.1,"aMS",@progbits,1
+    22	.L.fmt.int:
+    23		.asciz	"%d\n"
+    24		.size	.L.fmt.int, 4
+    25	
+    26		.section	".note.GNU-stack","",@progbits

@@ -1,0 +1,5 @@
+$ focused factorial with k = 1
+compiler status: 0
+lli-18 output:
+1
+program status: 0

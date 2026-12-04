@@ -1,0 +1,1 @@
+selected loop: do-while (examples/factorial_focus_do_while.qc), k = 6

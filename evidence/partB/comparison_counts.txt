@@ -1,0 +1,26 @@
+lines:
+  47 build/factorial.raw.ll
+  16 build/factorial.optimized.ll
+  60 evidence/partB/factorial.raw.s
+  26 evidence/partB/factorial.optimized.s
+ 149 total
+--- raw IR instruction counts
+alloca  3
+load    7
+store   5
+mul     1
+add     1
+icmp    2
+br      6
+call    1
+ret     1
+--- optimized IR instruction counts
+alloca  0
+load    0
+store   0
+mul     0
+add     0
+icmp    0
+br      0
+call    1
+ret     1

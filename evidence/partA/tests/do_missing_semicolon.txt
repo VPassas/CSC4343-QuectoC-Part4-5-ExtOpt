@@ -1,0 +1,4 @@
+$ ./build/quectoc --emit-llvm tests/do_missing_semicolon.qc
+PARSER_ERROR 3:1 syntax error
+compiler status: 1
+IR bytes: 0 (no LLVM IR emitted)

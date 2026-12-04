@@ -1,0 +1,4 @@
+$ ./build/quectoc --emit-llvm tests/do_scope_error.qc
+SEMANTIC_UNDECLARED local
+compiler status: 1
+IR bytes: 0 (no LLVM IR emitted)

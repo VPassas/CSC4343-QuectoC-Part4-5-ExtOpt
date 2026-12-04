@@ -1,0 +1,3 @@
+$ ./build/factorial.raw
+720
+native status: 0

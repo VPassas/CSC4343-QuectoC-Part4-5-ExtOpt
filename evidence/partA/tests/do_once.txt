@@ -1,0 +1,6 @@
+$ ./build/quectoc --emit-llvm tests/do_once.qc
+compiler status: 0
+IR bytes: 619
+lli-18 output:
+1
+program status: 0
